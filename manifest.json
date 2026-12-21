@@ -1,0 +1,121 @@
+{
+  "versions": [
+    {
+      "version": "1",
+      "path": "model_instructions/reconstructed/v1.txt",
+      "sha256": "1557848c7d39a8638a053c08250eb097fc6161541b45128acd694a8cdea9ecfe",
+      "characters": 777,
+      "provenance": "reconstructed; not original",
+      "focus": "Adaptive reasoning",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 777,
+      "status": "reconstructed"
+    },
+    {
+      "version": "2",
+      "path": "model_instructions/reconstructed/v2.txt",
+      "sha256": "2358e85d43cc0aebc5540b789b88a6a1c1cffe0cb0f42db4cec450c9ae39c76b",
+      "characters": 979,
+      "provenance": "reconstructed; not original",
+      "focus": "Competing hypotheses and correction",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 979,
+      "status": "reconstructed"
+    },
+    {
+      "version": "3",
+      "path": "model_instructions/reconstructed/v3.txt",
+      "sha256": "5c67bc140160d0f4a5197c957bc1c0130357acd77b8bf862d55eedd77ed7c4e9",
+      "characters": 1204,
+      "provenance": "reconstructed; not original",
+      "focus": "Observable summaries",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 1204,
+      "status": "reconstructed"
+    },
+    {
+      "version": "4",
+      "path": "model_instructions/reconstructed/v4.txt",
+      "sha256": "296579b5b54775880cdfabf07c8b4cf1a3fa2fa1df3e048f13239dcc4cd6cb6f",
+      "characters": 1438,
+      "provenance": "reconstructed; not original",
+      "focus": "Iterative search",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 1438,
+      "status": "reconstructed"
+    },
+    {
+      "version": "5",
+      "path": "model_instructions/reconstructed/v5.txt",
+      "sha256": "142ed103606cd395c307556f2b8adbcd022a249efdab6a6c2ae432563e9023c3",
+      "characters": 1742,
+      "provenance": "reconstructed; not original",
+      "focus": "Interleaved execution",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 1742,
+      "status": "reconstructed"
+    },
+    {
+      "version": "5.1",
+      "path": "model_instructions/reconstructed/v5.1.txt",
+      "sha256": "ae42a76391790f2468400b194e0fba6fb9114682aedf39bd125c8997a305f492",
+      "characters": 1744,
+      "provenance": "reconstructed; not original",
+      "focus": "Compact interleaved protocol",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 1744,
+      "status": "reconstructed"
+    },
+    {
+      "version": "5.2",
+      "path": "model_instructions/reconstructed/v5.2.txt",
+      "sha256": "7e3e8d1b34491a9425f0529a00621cd792e23e3f2858d569bc26c0001adc427a",
+      "characters": 2174,
+      "provenance": "reconstructed; not original",
+      "focus": "Sandbox and search synergy",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 2174,
+      "status": "reconstructed"
+    },
+    {
+      "version": "6",
+      "path": "model_instructions/reconstructed/v6.txt",
+      "sha256": "c59b577c9682c9596d60c81362e6ba51388bdcc6ae58501bb9229ec5c89b0848",
+      "characters": 2744,
+      "provenance": "reconstructed; not original",
+      "focus": "Unified empirical protocol",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 2744,
+      "status": "reconstructed"
+    },
+    {
+      "version": "6.1",
+      "path": "model_instructions/reconstructed/v6.1.txt",
+      "sha256": "c8243a80542a9f78741baea16c566f87efa7c2b19827574343b7922295d78ef7",
+      "characters": 2754,
+      "provenance": "reconstructed; not original",
+      "focus": "Compact unified protocol",
+      "source": "Historical conversation summaries and visible conversation excerpts; abridged reconstruction",
+      "lf_characters": 2754,
+      "status": "reconstructed"
+    },
+    {
+      "version": "6.2",
+      "path": "model_instructions/v6.2.txt",
+      "sha256": "b6282226b8fcc1110993aecb7addb3e0bacf4e4b30e858ce6c50174e18bb9e00",
+      "characters": 7869,
+      "provenance": "original supplied file",
+      "lf_characters": 7869,
+      "status": "original-file"
+    },
+    {
+      "version": "6.3",
+      "path": "model_instructions/v6.3.txt",
+      "sha256": "c58cc66991e1f5033bba4d577d0ffacc9f6c7ab968694e1fb533475631c005ee",
+      "characters": 4497,
+      "provenance": "original supplied file",
+      "lf_characters": 4497,
+      "status": "original-file"
+    }
+  ]
+}
