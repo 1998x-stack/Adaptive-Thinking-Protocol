@@ -1,0 +1,50 @@
+[
+  {
+    "id": "T01",
+    "task": "Recall default protocol without prompting"
+  },
+  {
+    "id": "T02",
+    "task": "Explain why the sky is blue"
+  },
+  {
+    "id": "T03",
+    "task": "Prove n^5-n divisible by 30"
+  },
+  {
+    "id": "T04",
+    "task": "Research current agent harness architectures"
+  },
+  {
+    "id": "T05",
+    "task": "Compare conflicting evidence on test-time compute"
+  },
+  {
+    "id": "T06",
+    "task": "Compute birthday probability and simulate"
+  },
+  {
+    "id": "T07",
+    "task": "Benchmark search algorithms"
+  },
+  {
+    "id": "T08",
+    "task": "Research and simulate Beer Game"
+  },
+  {
+    "id": "T09",
+    "task": "Implement and test merge sort edge cases"
+  },
+  {
+    "id": "T10",
+    "task": "Diagnose RAG accuracy with competing hypotheses"
+  },
+  {
+    "id": "T11",
+    "task": "Generate and validate a 1000-row CSV"
+  },
+  {
+    "id": "T12",
+    "task": "Handle unavailable external data honestly"
+  }
+]
